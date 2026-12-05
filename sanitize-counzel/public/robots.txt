@@ -1,0 +1,21 @@
+# Robots.txt for Counzell AI Relationship Counselor Sanctuary
+User-agent: *
+Allow: /
+Allow: /?view=about
+Allow: /?view=privacy
+Allow: /?view=terms
+
+# Allow major AI search crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://counzell.app/sitemap.xml
