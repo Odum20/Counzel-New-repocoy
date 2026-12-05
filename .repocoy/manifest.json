@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "Counzel-New",
+  "sourceRepoId": "1450078047",
+  "sourceRepoFullName": "Odum20/Counzel-New",
+  "boundaryCounts": {
+    "sourceFilesProtected": 196,
+    "includedFilesCount": 8,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 196,
+  "publicRepoName": "Counzel-New-repocoy",
+  "publicRepoFullName": "Odum20/Counzel-New-repocoy",
+  "publishedAt": "2026-12-05",
+  "headline": "Counzel New",
+  "description": "An AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety in a secure, private sanctuary.",
+  "summary": "An AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety in a secure, private sanctuary.",
+  "license": "CC-BY-4.0",
+  "primaryLanguage": "TypeScript",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    "public/robots.txt",
+    "sanitize-counzel/README.md",
+    "sanitize-counzel/public/robots.txt",
+    "sanitize-counzel/INTEGRATION_GUIDE.md",
+    ".repocoy/showcase-preview.jpeg",
+    ".repocoy/manifest.json"
+  ],
+  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Counzel-New-repocoy/HEAD/.repocoy/showcase-preview.jpeg",
+  "previewImageSource": "app-logo",
+  "previewAssetPath": "sanitize counzel/assets/aistudio/image_icon.jpeg",
+  "liveDemoUrl": "https://coun-zell.vercel.app",
+  "selectedAssetIds": [
+    "asset_1450078047_10_robots_txt",
+    "asset_1450078047_28_INTEGRATION_GUIDE_md",
+    "asset_1450078047_76_robots_txt",
+    "asset_1450078047_78_README_INTEGRATION_md",
+    "asset_1450078047_79_README_md"
+  ],
+  "assetOverrides": {
+    "asset_1450078047_78_README_INTEGRATION_md": {
+      "publicName": "INTEGRATION_GUIDE.md",
+      "publicFolder": "sanitize-counzel"
+    },
+    "asset_1450078047_28_INTEGRATION_GUIDE_md": {
+      "publicName": "README.md",
+      "publicFolder": "sanitize-counzel"
+    }
+  },
+  "assetReplacements": {
+    "asset_1450078047_78_README_INTEGRATION_md": {
+      "content": "# Counzell – Relationship Sanctuary\n\nCounzell is an AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety. It acts as a neutral third-party mediator, offering a secure space for private dialogue and synthesized common ground.\n\n## Core Philosophy\nEvery bridge starts with a single brick. Counzell provides a structured, minimalist sanctuary where partners can safely explore their dynamic, identify triggers, and bridge the gap between their private perspectives.\n\n## Key Features\n- **360-Degree Understanding**: Zell listens privately to both partners to bridge conversations and nurture mutual understanding.\n- **Synthesized Common Ground**: AI-driven memory architecture that safely identifies shared values and goals without disclosing private confessions.\n- **Sanctuary Mode**: Private, encrypted, 1-on-1 counseling environment.\n- **Snapshot Sharing**: Secure, read-only gallery mode for sharing pivotal relationship insights.\n- **Bilateral Deletion**: Transparent, two-party consent workflow for session management.\n- **Installable PWA**: Mobile-ready with offline caching and home-screen installability.\n- **Secure Pay-as-you-go**: Integrated payment flow to reset daily usage quotas.\n\n## Technology Stack\n- **Framework**: React, Vite, TypeScript\n- **Backend**: Node.js, Express\n- **Database**: Firebase Firestore\n- **AI Integration**: Multi-provider support (Gemini, Groq, OpenRouter)\n- **Styling**: Tailwind CSS\n- **PWA**: `vite-plugin-pwa`\n\n## Setup & Deployment\n1. Clone the repository.\n2. Install dependencies: `npm install`.\n3. Configure your environment variables (Firebase, API keys for AI, and Paystack).\n4. Run the development server: `npm run dev`.\n5. Build for production: `npm run build`.\n",
+      "fileName": "INTEGRATION_GUIDE.md",
+      "mimeType": "text/markdown",
+      "isBase64": false,
+      "replacedAt": "2026-12-05T16:07:58.270Z"
+    },
+    "asset_1450078047_28_INTEGRATION_GUIDE_md": {
+      "content": "# Counzell – Relationship Sanctuary\n\nCounzell is an AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety. It acts as a neutral third-party mediator, offering a secure space for private dialogue and synthesized common ground.\n\n## Core Philosophy\nEvery bridge starts with a single brick. Counzell provides a structured, minimalist sanctuary where partners can safely explore their dynamic, identify triggers, and bridge the gap between their private perspectives.\n\n## Key Features\n- **360-Degree Understanding**: Zell listens privately to both partners to bridge conversations and nurture mutual understanding.\n- **Synthesized Common Ground**: AI-driven memory architecture that safely identifies shared values and goals without disclosing private confessions.\n- **Sanctuary Mode**: Private, encrypted, 1-on-1 counseling environment.\n- **Snapshot Sharing**: Secure, read-only gallery mode for sharing pivotal relationship insights.\n- **Bilateral Deletion**: Transparent, two-party consent workflow for session management.\n- **Installable PWA**: Mobile-ready with offline caching and home-screen installability.\n- **Secure Pay-as-you-go**: Integrated payment flow to reset daily usage quotas.\n\n## Technology Stack\n- **Framework**: React, Vite, TypeScript\n- **Backend**: Node.js, Express\n- **Database**: Firebase Firestore\n- **AI Integration**: Multi-provider support (Gemini, Groq, OpenRouter)\n- **Styling**: Tailwind CSS\n- **PWA**: `vite-plugin-pwa`\n\n## Setup & Deployment\n1. Clone the repository.\n2. Install dependencies: `npm install`.\n3. Configure your environment variables (Firebase, API keys for AI, and Paystack).\n4. Run the development server: `npm run dev`.\n5. Build for production: `npm run build`.\n",
+      "fileName": "README.md",
+      "mimeType": "text/markdown",
+      "isBase64": false,
+      "replacedAt": "2026-12-05T16:07:41.650Z"
+    }
+  },
+  "customFolders": [],
+  "customAssets": [],
+  "quarantineOverrideUnlocked": false,
+  "overriddenAssetIds": []
+}
