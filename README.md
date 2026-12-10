@@ -46,7 +46,7 @@ Maintained by Kwesi Atopi Odum (Odum20). Published via Repocoy Builder.
 
 ## License
 
-Repocoy documentation and visual artifacts are provided under **CC-BY-4.0**.
+Repocoy documentation and visual artifacts are provided under **All Rights Reserved**.
 
 ---
 _Curated via Repocoy Builder from a private repository. Proprietary source code remains private and excluded._
