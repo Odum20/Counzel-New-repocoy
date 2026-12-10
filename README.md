@@ -8,11 +8,11 @@ An AI-powered communication bridge designed to help partners navigate disagreeme
 
 ## Problem Solved
 
-Teams working with TypeScript systems need predictable architecture, verified documentation, and visual clarity without exposing proprietary internal implementation details.
+Teams working with React systems need predictable architecture, verified documentation, and visual clarity without exposing proprietary internal implementation details.
 
 ## Key Features
 
-- Modular architecture built around TypeScript
+- Modular architecture built around React
 - Includes 5 curated architecture & technical documentation files
 - Structured public Repocoy layout generated with source isolation
 
@@ -30,9 +30,8 @@ Teams working with TypeScript systems need predictable architecture, verified do
 ## Included Materials
 
 - [robots.txt](./public/robots.txt)
-- [INTEGRATION_GUIDE.md](./sanitize-counzel/INTEGRATION_GUIDE.md)
+- [README.md](./sanitize-counzel/README.md)
 - [robots.txt](./sanitize-counzel/public/robots.txt)
-- [README_INTEGRATION.md](./sanitize-counzel/README_INTEGRATION.md)
 - [README.md](./sanitize-counzel/README.md)
 
 ## Credits & Acknowledgements
