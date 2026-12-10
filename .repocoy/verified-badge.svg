@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="85" viewBox="0 0 840 85" role="img" aria-label="Published with Repocoy: 27 commits · 196 files private · Stack: React, Gemini API, TypeScript, Express, Tailwind CSS, Firebase, Bun, Motion">
+  <title>Published with Repocoy — 27 commits · 196 files private · Stack: React, Gemini API, TypeScript, Express, Tailwind CSS, Firebase, Bun, Motion</title>
+  <style>
+    .plate { fill: #ffffff; stroke: #e4e4e7; }
+    .divider { stroke: #e4e4e7; }
+    .kicker { fill: #71717a; }
+    .brand-repo { fill: #09090b; }
+    .brand-coy { fill: #0891b2; }
+    .stat-num { fill: #09090b; }
+    .stat-muted { fill: #71717a; }
+    .stat-dot { fill: #a1a1aa; }
+    .stack-label { fill: #71717a; }
+    .stack-item { fill: #18181b; }
+    .mark-back { fill: #18181b; stroke: #d4d4d8; }
+    .mark-visor { fill: #0891b2; }
+
+    @media (prefers-color-scheme: dark) {
+      .plate { fill: #0c0c0f; stroke: #27272a; }
+      .divider { stroke: #27272a; }
+      .kicker { fill: #a1a1aa; }
+      .brand-repo { fill: #fafafa; }
+      .brand-coy { fill: #22d3ee; }
+      .stat-num { fill: #fafafa; }
+      .stat-muted { fill: #a1a1aa; }
+      .stat-dot { fill: #52525b; }
+      .stack-label { fill: #a1a1aa; }
+      .stack-item { fill: #e4e4e7; }
+      .mark-back { fill: #18181b; stroke: #27272a; }
+      .mark-visor { fill: #06b6d4; }
+    }
+  </style>
+
+  <!-- Flat Architectural Plate -->
+  <rect class="plate" x="0.75" y="0.75" width="838.5" height="83.5" rx="8" stroke-width="1"/>
+
+  <!-- Row 1 Left: Repocoy Hexagon Mark + Brand Wordmark -->
+  <g transform="translate(16, 10.5) scale(0.32)">
+    <path class="mark-back" d="M 44 4 L 78 23.5 L 78 62.5 L 44 82 L 10 62.5 L 10 23.5 Z" stroke-width="1.5"/>
+    <path class="mark-visor" d="M 44 12 L 72 28 L 72 58 L 44 74 L 16 58 L 16 28 Z"/>
+    <path d="M 35 32 L 23 43 L 35 54" fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 53 32 L 65 43 L 53 54" fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="44" cy="43" r="4.8" fill="#ffffff"/>
+  </g>
+
+  <text x="52" y="28.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-0.2">
+    <tspan class="kicker" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">PUBLISHED WITH </tspan>
+    <tspan class="brand-repo" font-size="14" font-weight="800">Repo</tspan><tspan class="brand-coy" font-size="14" font-weight="800">coy</tspan>
+  </text>
+  <!-- Row 1 Right: Commits & Private Files pinned cleanly to right GitHub edge -->
+  <text x="822" y="28.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    <tspan class="stat-num" font-weight="700">27</tspan>
+    <tspan class="stat-muted"> commits </tspan>
+    <tspan class="stat-dot">· </tspan>
+    <tspan class="stat-num" font-weight="700">196</tspan>
+    <tspan class="stat-muted"> files private</tspan>
+  </text>
+  <!-- Hairline divider -->
+  <line class="divider" x1="16" y1="47" x2="824" y2="47" stroke-width="1"/>
+  <!-- Stack Label & Clean Unboxed Monospace List -->
+  <text class="stack-label" x="16" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">STACK</text>
+  <text class="stack-item" x="68" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">React</text>
+  <text class="stat-dot" x="109" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">·</text>
+  <text class="stack-item" x="120" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Gemini API</text>
+  <text class="stat-dot" x="195" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">·</text>
+  <text class="stack-item" x="206" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">TypeScript</text>
+  <text class="stat-dot" x="281" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">·</text>
+  <text class="stack-item" x="292" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Express</text>
+  <text class="stat-dot" x="347" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">·</text>
+  <text class="stack-item" x="358" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Tailwind CSS</text>
+  <text class="stat-dot" x="447" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">·</text>
+  <text class="stack-item" x="458" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Firebase</text>
+  <text class="stat-dot" x="520" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">·</text>
+  <text class="stack-item" x="531" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Bun</text>
+  <text class="stat-dot" x="559" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">·</text>
+  <text class="stack-item" x="570" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Motion</text>
+</svg>

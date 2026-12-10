@@ -1,9 +1,7 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "generator": "repocoy",
-  "originRepoName": "Counzel-New",
-  "sourceRepoId": "1450078047",
-  "sourceRepoFullName": "Odum20/Counzel-New",
+  "sourceRepoHash": "23174b39d81373b514d02b38eba3f18e1bf751f56116c14b171eb6868ed94567",
   "boundaryCounts": {
     "sourceFilesProtected": 196,
     "includedFilesCount": 8,
@@ -12,7 +10,7 @@
   "excludedSourceFilesCount": 196,
   "publicRepoName": "Counzel-New-repocoy",
   "publicRepoFullName": "Odum20/Counzel-New-repocoy",
-  "publishedAt": "2026-12-05",
+  "publishedAt": "2026-12-10",
   "headline": "Counzel New",
   "description": "An AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety in a secure, private sanctuary.",
   "summary": "An AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety in a secure, private sanctuary.",
@@ -25,12 +23,12 @@
     "sanitize-counzel/README.md",
     "sanitize-counzel/public/robots.txt",
     "sanitize-counzel/INTEGRATION_GUIDE.md",
-    ".repocoy/showcase-preview.jpeg",
+    ".repocoy/showcase-preview.webp",
     ".repocoy/manifest.json"
   ],
-  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Counzel-New-repocoy/HEAD/.repocoy/showcase-preview.jpeg",
-  "previewImageSource": "app-logo",
-  "previewAssetPath": "sanitize counzel/assets/aistudio/image_icon.jpeg",
+  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Counzel-New-repocoy/HEAD/.repocoy/showcase-preview.webp",
+  "previewImageSource": "og-image",
+  "previewAssetPath": "public/opengraph.webp",
   "liveDemoUrl": "https://coun-zell.vercel.app",
   "selectedAssetIds": [
     "asset_1450078047_10_robots_txt",
@@ -52,21 +50,62 @@
   "assetReplacements": {
     "asset_1450078047_78_README_INTEGRATION_md": {
       "content": "# Counzell – Relationship Sanctuary\n\nCounzell is an AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety. It acts as a neutral third-party mediator, offering a secure space for private dialogue and synthesized common ground.\n\n## Core Philosophy\nEvery bridge starts with a single brick. Counzell provides a structured, minimalist sanctuary where partners can safely explore their dynamic, identify triggers, and bridge the gap between their private perspectives.\n\n## Key Features\n- **360-Degree Understanding**: Zell listens privately to both partners to bridge conversations and nurture mutual understanding.\n- **Synthesized Common Ground**: AI-driven memory architecture that safely identifies shared values and goals without disclosing private confessions.\n- **Sanctuary Mode**: Private, encrypted, 1-on-1 counseling environment.\n- **Snapshot Sharing**: Secure, read-only gallery mode for sharing pivotal relationship insights.\n- **Bilateral Deletion**: Transparent, two-party consent workflow for session management.\n- **Installable PWA**: Mobile-ready with offline caching and home-screen installability.\n- **Secure Pay-as-you-go**: Integrated payment flow to reset daily usage quotas.\n\n## Technology Stack\n- **Framework**: React, Vite, TypeScript\n- **Backend**: Node.js, Express\n- **Database**: Firebase Firestore\n- **AI Integration**: Multi-provider support (Gemini, Groq, OpenRouter)\n- **Styling**: Tailwind CSS\n- **PWA**: `vite-plugin-pwa`\n\n## Setup & Deployment\n1. Clone the repository.\n2. Install dependencies: `npm install`.\n3. Configure your environment variables (Firebase, API keys for AI, and Paystack).\n4. Run the development server: `npm run dev`.\n5. Build for production: `npm run build`.\n",
+      "publicPath": "sanitize-counzel/INTEGRATION_GUIDE.md",
       "fileName": "INTEGRATION_GUIDE.md",
       "mimeType": "text/markdown",
       "isBase64": false,
-      "replacedAt": "2026-12-05T16:07:58.270Z"
+      "replacedAt": "2026-12-05T16:07:58.270Z",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Counzel-New-repocoy/HEAD/sanitize-counzel/INTEGRATION_GUIDE.md"
     },
     "asset_1450078047_28_INTEGRATION_GUIDE_md": {
       "content": "# Counzell – Relationship Sanctuary\n\nCounzell is an AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety. It acts as a neutral third-party mediator, offering a secure space for private dialogue and synthesized common ground.\n\n## Core Philosophy\nEvery bridge starts with a single brick. Counzell provides a structured, minimalist sanctuary where partners can safely explore their dynamic, identify triggers, and bridge the gap between their private perspectives.\n\n## Key Features\n- **360-Degree Understanding**: Zell listens privately to both partners to bridge conversations and nurture mutual understanding.\n- **Synthesized Common Ground**: AI-driven memory architecture that safely identifies shared values and goals without disclosing private confessions.\n- **Sanctuary Mode**: Private, encrypted, 1-on-1 counseling environment.\n- **Snapshot Sharing**: Secure, read-only gallery mode for sharing pivotal relationship insights.\n- **Bilateral Deletion**: Transparent, two-party consent workflow for session management.\n- **Installable PWA**: Mobile-ready with offline caching and home-screen installability.\n- **Secure Pay-as-you-go**: Integrated payment flow to reset daily usage quotas.\n\n## Technology Stack\n- **Framework**: React, Vite, TypeScript\n- **Backend**: Node.js, Express\n- **Database**: Firebase Firestore\n- **AI Integration**: Multi-provider support (Gemini, Groq, OpenRouter)\n- **Styling**: Tailwind CSS\n- **PWA**: `vite-plugin-pwa`\n\n## Setup & Deployment\n1. Clone the repository.\n2. Install dependencies: `npm install`.\n3. Configure your environment variables (Firebase, API keys for AI, and Paystack).\n4. Run the development server: `npm run dev`.\n5. Build for production: `npm run build`.\n",
+      "publicPath": "sanitize-counzel/README.md",
       "fileName": "README.md",
       "mimeType": "text/markdown",
       "isBase64": false,
-      "replacedAt": "2026-12-05T16:07:41.650Z"
+      "replacedAt": "2026-12-05T16:07:41.650Z",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/Counzel-New-repocoy/HEAD/sanitize-counzel/README.md"
     }
   },
   "customFolders": [],
   "customAssets": [],
   "quarantineOverrideUnlocked": false,
-  "overriddenAssetIds": []
+  "overriddenAssetIds": [],
+  "proofOfWorkDisplay": {
+    "showBrand": true,
+    "showCommitStats": true,
+    "showStack": true
+  },
+  "proofOfWork": {
+    "enabled": true,
+    "algorithm": "HMAC-SHA256",
+    "fingerprint": "c613831da5b2",
+    "signature": "c613831da5b206f2808570f158d8be855f46c26c1f917b973f24e6cbdfab5049",
+    "display": {
+      "showBrand": true,
+      "showCommitStats": true,
+      "showStack": true
+    },
+    "stats": {
+      "version": "1.1",
+      "sourceRepoHash": "23174b39d81373b514d02b38eba3f18e1bf751f56116c14b171eb6868ed94567",
+      "publicRepoFullName": "Odum20/Counzel-New-repocoy",
+      "primaryLanguage": "React",
+      "languages": [
+        "React",
+        "Gemini API",
+        "TypeScript",
+        "Express",
+        "Tailwind CSS",
+        "Firebase",
+        "Bun",
+        "Motion"
+      ],
+      "commitCount": 27,
+      "lockedSourceFilesCount": 196,
+      "includedFilesCount": 6,
+      "includedFilesSha256": "81648ded413590d590a4004335baf3e2b099a43041493e94aa2733dd5af75a27",
+      "issuedAt": "2026-12-10T21:44:01.211Z"
+    }
+  }
 }
