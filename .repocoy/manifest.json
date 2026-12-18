@@ -3,11 +3,10 @@
   "generator": "repocoy",
   "sourceRepoHash": "23174b39d81373b514d02b38eba3f18e1bf751f56116c14b171eb6868ed94567",
   "boundaryCounts": {
-    "sourceFilesProtected": 196,
-    "includedFilesCount": 8,
-    "failedFilesCount": 0
+    "includedFilesCount": 7,
+    "sourceFilesProtected": 207
   },
-  "excludedSourceFilesCount": 196,
+  "excludedSourceFilesCount": 207,
   "publicRepoName": "Counzel-New-repocoy",
   "publicRepoFullName": "Odum20/Counzel-New-repocoy",
   "publishedAt": "2026-12-10",
@@ -17,13 +16,12 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "README.md",
     "LICENSE",
+    "README.md",
     "public/robots.txt",
+    "sanitize-counzel/INTEGRATION_GUIDE.md",
     "sanitize-counzel/README.md",
     "sanitize-counzel/public/robots.txt",
-    "sanitize-counzel/INTEGRATION_GUIDE.md",
-    ".repocoy/showcase-preview.webp",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Counzel-New-repocoy/HEAD/.repocoy/showcase-preview.webp",
@@ -81,8 +79,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "1c9adcc18e5d",
-    "signature": "1c9adcc18e5d37a9594b93ad99be3f4a47118edc860b68971612d6ee2ec65249",
+    "fingerprint": "5e37a39b3ed0",
+    "signature": "5e37a39b3ed06bc76fa7384c80c796ecf24a53a42f73e1b486fb188e9517ea7f",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
@@ -103,11 +101,13 @@
         "Bun",
         "Motion"
       ],
-      "commitCount": 27,
-      "lockedSourceFilesCount": 196,
+      "commitCount": 47,
+      "lockedSourceFilesCount": 207,
       "includedFilesCount": 6,
       "includedFilesSha256": "81648ded413590d590a4004335baf3e2b099a43041493e94aa2733dd5af75a27",
-      "issuedAt": "2026-12-10T21:58:27.032Z"
+      "issuedAt": "2026-12-18T00:09:48.516Z"
     }
-  }
+  },
+  "schemaVersion": "1.1",
+  "lastSyncedAt": "Just now"
 }
