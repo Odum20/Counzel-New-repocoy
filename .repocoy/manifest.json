@@ -79,8 +79,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "5e37a39b3ed0",
-    "signature": "5e37a39b3ed06bc76fa7384c80c796ecf24a53a42f73e1b486fb188e9517ea7f",
+    "fingerprint": "6065a69524a5",
+    "signature": "6065a69524a5fd99ebc0103496ebb3fd4ac1b2e1899e9765c609a2d3c63fb5ae",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
@@ -101,11 +101,12 @@
         "Bun",
         "Motion"
       ],
-      "commitCount": 47,
+      "commitCount": 49,
       "lockedSourceFilesCount": 207,
       "includedFilesCount": 6,
       "includedFilesSha256": "81648ded413590d590a4004335baf3e2b099a43041493e94aa2733dd5af75a27",
-      "issuedAt": "2026-12-18T00:09:48.516Z"
+      "originCreatedAt": "2026-11-08T07:44:15Z",
+      "issuedAt": "2026-12-24T23:14:51.323Z"
     }
   },
   "schemaVersion": "1.1",
