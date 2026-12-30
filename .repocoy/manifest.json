@@ -4,9 +4,9 @@
   "sourceRepoHash": "23174b39d81373b514d02b38eba3f18e1bf751f56116c14b171eb6868ed94567",
   "boundaryCounts": {
     "includedFilesCount": 7,
-    "sourceFilesProtected": 207
+    "sourceFilesProtected": 211
   },
-  "excludedSourceFilesCount": 207,
+  "excludedSourceFilesCount": 211,
   "publicRepoName": "Counzel-New-repocoy",
   "publicRepoFullName": "Odum20/Counzel-New-repocoy",
   "publishedAt": "2026-12-10",
@@ -73,18 +73,24 @@
   "overriddenAssetIds": [],
   "proofOfWorkDisplay": {
     "showBrand": true,
-    "showCommitStats": true,
-    "showStack": true
+    "showStack": true,
+    "showOriginDate": true,
+    "showCommits": true,
+    "showPrivateFiles": true,
+    "showCommitStats": true
   },
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "6065a69524a5",
-    "signature": "6065a69524a5fd99ebc0103496ebb3fd4ac1b2e1899e9765c609a2d3c63fb5ae",
+    "fingerprint": "ca5e2fb76d30",
+    "signature": "ca5e2fb76d307249a70ec02c43513d04a789c0e8c612e454f9b3a877b9a1f79c",
     "display": {
       "showBrand": true,
-      "showCommitStats": true,
-      "showStack": true
+      "showStack": true,
+      "showOriginDate": true,
+      "showCommits": true,
+      "showPrivateFiles": true,
+      "showCommitStats": true
     },
     "stats": {
       "version": "1.1",
@@ -101,12 +107,12 @@
         "Bun",
         "Motion"
       ],
-      "commitCount": 49,
-      "lockedSourceFilesCount": 207,
+      "commitCount": 50,
+      "lockedSourceFilesCount": 211,
       "includedFilesCount": 6,
       "includedFilesSha256": "81648ded413590d590a4004335baf3e2b099a43041493e94aa2733dd5af75a27",
       "originCreatedAt": "2026-11-08T07:44:15Z",
-      "issuedAt": "2026-12-24T23:14:51.323Z"
+      "issuedAt": "2026-12-30T15:24:31.473Z"
     }
   },
   "schemaVersion": "1.1",
