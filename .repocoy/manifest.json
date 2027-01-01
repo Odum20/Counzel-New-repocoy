@@ -3,36 +3,38 @@
   "generator": "repocoy",
   "sourceRepoHash": "23174b39d81373b514d02b38eba3f18e1bf751f56116c14b171eb6868ed94567",
   "boundaryCounts": {
-    "includedFilesCount": 7,
-    "sourceFilesProtected": 211
+    "sourceFilesProtected": 211,
+    "includedFilesCount": 8,
+    "failedFilesCount": 0
   },
   "excludedSourceFilesCount": 211,
   "publicRepoName": "Counzel-New-repocoy",
   "publicRepoFullName": "Odum20/Counzel-New-repocoy",
-  "publishedAt": "2026-12-10",
+  "publishedAt": "2027-01-01",
   "headline": "Counzel New",
   "description": "An AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety in a secure, private sanctuary.",
   "summary": "An AI-powered communication bridge designed to help partners navigate disagreements, understand core needs, and rebuild emotional safety in a secure, private sanctuary.",
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "LICENSE",
     "README.md",
+    "LICENSE",
     "public/robots.txt",
     "sanitize-counzel/INTEGRATION_GUIDE.md",
-    "sanitize-counzel/README.md",
     "sanitize-counzel/public/robots.txt",
+    "sanitize-counzel/README.md",
+    ".repocoy/showcase-preview.webp",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/Counzel-New-repocoy/HEAD/.repocoy/showcase-preview.webp",
   "previewImageSource": "manual",
   "liveDemoUrl": "https://coun-zell.vercel.app",
   "selectedAssetIds": [
-    "asset_1450078047_10_robots_txt",
-    "asset_1450078047_28_INTEGRATION_GUIDE_md",
-    "asset_1450078047_76_robots_txt",
-    "asset_1450078047_79_README_md",
-    "custom_restored_live_1_sanitize-counzel_INTEGRATION_GUIDE_md"
+    "custom_restored_live_1_sanitize-counzel_INTEGRATION_GUIDE_md",
+    "asset_1450078047_15_robots_txt",
+    "asset_1450078047_33_INTEGRATION_GUIDE_md",
+    "asset_1450078047_84_README_md",
+    "asset_1450078047_81_robots_txt"
   ],
   "assetOverrides": {
     "asset_1450078047_28_INTEGRATION_GUIDE_md": {
@@ -71,6 +73,9 @@
   ],
   "quarantineOverrideUnlocked": false,
   "overriddenAssetIds": [],
+  "acknowledgedWarningPaths": [
+    "sanitize counzel/INTEGRATION_GUIDE.md"
+  ],
   "proofOfWorkDisplay": {
     "showBrand": true,
     "showStack": true,
@@ -82,8 +87,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "2bee57ca1a51",
-    "signature": "2bee57ca1a515abecf043683d85a9ed9a0aac92ff80e595edaf7791e8207390a",
+    "fingerprint": "754dd8cadea8",
+    "signature": "754dd8cadea8b268b82847b92892cd2ad4645e08be23fbdf97295f5b903305ce",
     "display": {
       "showBrand": true,
       "showStack": true,
@@ -112,9 +117,7 @@
       "includedFilesCount": 6,
       "includedFilesSha256": "81648ded413590d590a4004335baf3e2b099a43041493e94aa2733dd5af75a27",
       "originCreatedAt": "2026-11-08T07:44:15Z",
-      "issuedAt": "2026-12-31T17:25:24.061Z"
+      "issuedAt": "2027-01-01T09:29:48.626Z"
     }
-  },
-  "schemaVersion": "1.1",
-  "lastSyncedAt": "Just now"
+  }
 }
